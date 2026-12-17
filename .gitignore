@@ -1,0 +1,7 @@
+out/
+# local output directory
+node_modules/
+*.log
+.DS_Store
+.env
+# local run output
